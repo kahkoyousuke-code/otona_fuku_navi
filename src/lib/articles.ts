@@ -196,6 +196,8 @@ const RELATED_OVERRIDES: Record<string, string[]> = {
   "12gatsu-fukusou": ["onaka-coat-erabikata", "hosomi-down-hinso"],
   "1gatsu-fukusou": ["inner-down-otona", "otona-down-jacket"],
   "gasshiri-down-ikatsui": ["katahaba-hiroi-coat", "gasshiri-knit-pichipichi"],
+  "gasshiri-pants-futomomo": ["gasshiri-knit-pichipichi", "gasshiri-down-ikatsui"],
+  "gasshiri-knit-pichipichi": ["gasshiri-pants-futomomo", "gasshiri-down-ikatsui"],
 };
 
 /**
