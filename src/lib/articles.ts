@@ -201,6 +201,8 @@ const RELATED_OVERRIDES: Record<string, string[]> = {
   "hosomi-pants-hinso": ["hosomi-knit-hinso", "hosomi-down-hinso"],
   "hosomi-knit-hinso": ["hosomi-pants-hinso", "hosomi-down-hinso"],
   "hosomi-down-hinso": ["hosomi-pants-hinso", "hosomi-coat-kirarenai"],
+  "onaka-jacket-erabikata": ["onaka-shirt-in-out", "onaka-pants-erabikata"],
+  "jacket-taikei-betsu-erabikata": ["onaka-jacket-erabikata"],
 };
 
 /**
