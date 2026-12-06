@@ -96,6 +96,8 @@
 - `content/articles/*.md`（frontmatter: title / description / date / tags）を置くだけで一覧・個別ページ・OGP・診断CTAが自動生成される
 - Markdown対応記法は `##`/`###`・`**太字**`・`*斜体*`・`- 箇条書き`・段落のみ。**リンク記法 `[]()` と番号リスト `1.` は非対応**（表示が崩れるので使わない）
 - タグの日本語ラベル・グループ分けは `src/lib/articles.ts` の `TAG_LABELS` / `TAG_GROUPS`
+- 記事を編集する前に `git status` とファイルの更新時刻を確認する。別セッションが編集中らしければ並行して編集せず報告する
+- 記事を書いたら（新規・加筆とも）、図にしたほうが伝わる箇所に `diagram-master` で図を入れる。数値・事実は本文にあるものだけ。不要なら入れない。順番は 執筆 → 図解 → article-reviewer → proofreader
 
 ### アフィリエイト方針
 - **Yahoo!ショッピングのZOZOTOWN店主軸**（`store.shopping.yahoo.co.jp/zozo/search.html?p=キーワード` の店内検索にリンク）
