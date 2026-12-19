@@ -193,7 +193,7 @@ export function getStarterGuide(): StarterGuide {
  */
 const RELATED_OVERRIDES: Record<string, string[]> = {
   "polo-shirt-otona": ["otona-knit-erabikata", "11gatsu-fukusou"],
-  "12gatsu-fukusou": ["onaka-coat-erabikata", "hosomi-down-hinso"],
+  "12gatsu-fukusou": ["1gatsu-fukusou", "onaka-coat-erabikata"],
   "1gatsu-fukusou": ["inner-down-otona", "otona-down-jacket"],
   "gasshiri-down-ikatsui": ["katahaba-hiroi-coat", "gasshiri-knit-pichipichi"],
   "gasshiri-pants-futomomo": ["gasshiri-knit-pichipichi", "gasshiri-down-ikatsui"],
